@@ -5,7 +5,7 @@ import logging
 logging.basicConfig(level=logging.INFO, format='[%(asctime)s]: %(message)s:')
 
 
-project_name = "Mlflow-Project"
+project_name = "Mlflow-project"
 
 
 list_of_files = [
